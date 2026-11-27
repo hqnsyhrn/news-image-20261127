@@ -9,8 +9,11 @@
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { join } from 'node:path';
-import { Resvg } from '@resvg/resvg-js';
+
+const req = createRequire(import.meta.url);
+const { Resvg } = req('./vendor/resvg/index.js');
 
 const svg = readFileSync(new URL('./image/news-cover.svg', import.meta.url), 'utf8');
 const png = new Resvg(svg, {
