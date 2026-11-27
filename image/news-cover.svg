@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" font-family="DejaVu Sans">
 <rect width="1024" height="1024" fill="#f7f2e8"/>
+<!-- WORLD NEWS 27 November 2026 - authored in session -->
 <text x="22" y="38" font-size="15" font-weight="bold" fill="#a01f2e" letter-spacing="1">THE WORLD IN ONE DAY</text>
 <text x="1002" y="38" font-size="12.5" fill="#1d232e" text-anchor="end" font-weight="bold">36 STORIES · 9 REGIONS · 11 FIELDS</text>
 <line x1="22" y1="48" x2="1002" y2="48" stroke="#1d232e" stroke-width="2.4"/>
